@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Qualities and Abilities | Mojave CTE</title>
+  <title>Interpersonal Skills | Mojave CTE</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -20,23 +20,26 @@
             wrsteal: {
               50: '#F0FAFB',
               100: '#D6F2F5',
-              400: '#26B5C6',
-              500: '#009BB0',
+              500: '#0095A8',
               600: '#008B9B',
               700: '#006E7B',
               800: '#005560',
+              900: '#003E47',
+            },
+            wrsgreen: {
+              50: '#F5FCEA',
+              100: '#E5F7CC',
+              400: '#94D43B',
+              500: '#78BE20',
+              600: '#63A315',
+              700: '#4D8010',
+              800: '#3B630C',
             },
             wrsorange: {
               50: '#FFF6F0',
               100: '#FFE6D5',
               500: '#F37021',
               600: '#DC5B0E',
-            },
-            wrsgreen: {
-              50: '#F5FCEA',
-              100: '#E5F7CC',
-              500: '#78BE20',
-              700: '#4D8010',
             }
           }
         }
@@ -44,40 +47,40 @@
     }
   </script>
 </head>
-<body class="bg-wrsteal-50/70 text-wrsblack-900 font-sans antialiased min-h-screen flex flex-col">
-
-  <!-- TOP LOGO ACCENT STRIP -->
-  <div class="bg-gradient-to-r from-wrsblack-900 via-wrsteal-600 to-wrsorange-500 h-1.5"></div>
+<body class="bg-wrsgreen-50/40 text-wrsblack-900 font-sans antialiased min-h-screen flex flex-col">
 
   <!-- HEADER -->
-  <header class="bg-white text-wrsblack-900 border-b-4 border-wrsteal-600 shadow-sm sticky top-0 z-30">
+  <header class="bg-wrsteal-800 text-white border-b-4 border-wrsgreen-500 shadow-lg sticky top-0 z-30">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
       <a href="index.html" class="flex items-center gap-3 hover:opacity-90 transition">
-        <div class="w-10 h-10 rounded-xl bg-wrsteal-600 border-2 border-wrsblack-900 flex items-center justify-center shrink-0 shadow-xs">
-          <i class="fa-solid fa-user-check text-white text-lg"></i>
+        <div class="w-10 h-10 rounded-xl bg-wrsblack-900 border-2 border-wrsgreen-500 flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-people-group text-wrsgreen-400 text-lg"></i>
         </div>
         <div>
-          <span class="text-xs font-extrabold uppercase tracking-widest text-wrsteal-600">Category 1 • Standards 1–5</span>
-          <h1 class="text-base sm:text-lg font-extrabold tracking-tight leading-tight text-wrsblack-900">Personal Qualities and Abilities</h1>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-wrsgreen-400">Category 2 • Standards 6–10</span>
+          <h1 class="text-base sm:text-lg font-extrabold tracking-tight leading-tight text-white">Interpersonal Skills</h1>
         </div>
       </a>
       <a href="index.html"
-        class="px-3.5 py-2 rounded-xl bg-wrsblack-900 hover:bg-wrsteal-700 text-xs font-bold text-white flex items-center gap-2 transition shadow-xs">
-        <i class="fa-solid fa-arrow-left text-wrsteal-400"></i>
+        class="px-3.5 py-2 rounded-xl bg-wrsteal-900 hover:bg-wrsblack-900 border border-wrsgreen-500/40 text-xs font-bold text-white flex items-center gap-2 transition">
+        <i class="fa-solid fa-arrow-left text-wrsgreen-400"></i>
         <span>Back to Categories</span>
       </a>
     </div>
   </header>
 
+  <!-- CATEGORY ACCENT BAR -->
+  <div class="bg-gradient-to-r from-wrsgreen-500 via-wrsteal-600 to-wrsblack-900 h-1.5"></div>
+
   <!-- MAIN CONTENT -->
   <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
-    <div class="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b-2 border-wrsteal-600/20 pb-4">
+    <div class="mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-wrsgreen-500/25 pb-4">
       <div>
-        <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-wrsteal-100 text-wrsteal-800 text-[11px] font-extrabold uppercase tracking-wider mb-1.5">
-          <span class="w-2 h-2 rounded-full bg-wrsteal-600"></span>
-          WRS Domain • Personal Qualities &amp; Abilities
+        <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-wrsgreen-100 text-wrsgreen-800 text-[11px] font-extrabold uppercase tracking-wider mb-1.5">
+          <span class="w-2 h-2 rounded-full bg-wrsgreen-500"></span>
+          WRS Domain • Interpersonal Skills
         </div>
-        <h2 class="text-2xl font-extrabold text-wrsblack-900">Personal Qualities and Abilities Standards</h2>
+        <h2 class="text-2xl font-extrabold text-wrsblack-900">Interpersonal Skills Standards</h2>
         <p class="text-xs sm:text-sm text-slate-600 mt-1">Select an available standard below to launch its interactive module.</p>
       </div>
     </div>
@@ -86,20 +89,20 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="bg-wrsteal-600 text-white border-t-4 border-wrsblack-900 py-5 px-4 sm:px-6 text-xs">
+  <footer class="bg-wrsteal-900 text-slate-300 border-t-4 border-wrsgreen-500 py-5 px-4 sm:px-6 text-xs">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-      <div><span class="font-extrabold">Mojave High School CTE</span> &bull; <span class="text-wrsteal-100 font-semibold">Workplace Readiness Skills Curriculum</span></div>
-      <div class="text-wrsteal-100 font-medium">Created by OD</div>
+      <div><span class="text-white font-bold">Mojave High School CTE</span> &bull; <span class="text-wrsgreen-400 font-semibold">Workplace Readiness Skills Curriculum</span></div>
+      <div class="text-slate-400">Created by OD</div>
     </div>
   </footer>
 
   <script>
     const CATEGORY_STANDARDS = [
-      { code: "CTE WRS S.1", title: "Creativity and Innovation", description: "Employs originality, inventiveness, and resourcefulness in the workplace.", duration: "~15 Mins", icon: "fa-lightbulb", status: "available", href: "cte-wrs-s1-module.html" },
-      { code: "CTE WRS S.2", title: "Critical Thinking and Problem-Solving", description: "Uses sound reasoning to analyze problems, evaluate potential solutions, and implement effective courses of action.", duration: "~15 Mins", icon: "fa-puzzle-piece", status: "coming-soon", href: "#" },
-      { code: "CTE WRS S.3", title: "Initiative and Self-Direction", description: "Independently looks for ways to improve the workplace and accomplish tasks.", duration: "~15 Mins", icon: "fa-compass", status: "coming-soon", href: "#" },
-      { code: "CTE WRS S.4", title: "Integrity", description: "Complies with laws, procedures, and workplace policies; demonstrates honesty, fairness, and respect.", duration: "~15 Mins", icon: "fa-scale-balanced", status: "coming-soon", href: "#" },
-      { code: "CTE WRS S.5", title: "Work Ethic", description: "Consistently works to the best of one's ability and is diligent, dependable, and accountable for one's actions.", duration: "~15 Mins", icon: "fa-briefcase", status: "coming-soon", href: "#" }
+      { code: "CTE WRS S.6", title: "Conflict Resolution", description: "Negotiates diplomatic solutions to interpersonal and workplace issues.", duration: "~15 Mins", icon: "fa-handshake", status: "coming-soon", href: "#" },
+      { code: "CTE WRS S.7", title: "Listening and Speaking", description: "Listens attentively and asks questions to clarify meaning; articulates ideas clearly in a manner appropriate for the setting and audience.", duration: "~15 Mins", icon: "fa-ear-listen", status: "coming-soon", href: "#" },
+      { code: "CTE WRS S.8", title: "Respect for Diversity", description: "Values individual differences and works collaboratively with people of diverse backgrounds, viewpoints, and experiences.", duration: "~15 Mins", icon: "fa-earth-americas", status: "coming-soon", href: "#" },
+      { code: "CTE WRS S.9", title: "Customer Service Orientation", description: "Anticipates and addresses the needs of customers and coworkers, providing thoughtful, courteous, and knowledgeable service.", duration: "~15 Mins", icon: "fa-headset", status: "coming-soon", href: "#" },
+      { code: "CTE WRS S.10", title: "Teamwork", description: "Shares responsibility for collaborative work and respects the thoughts, opinions, and contributions of other team members.", duration: "~15 Mins", icon: "fa-users", status: "coming-soon", href: "#" }
     ];
 
     document.getElementById('cards-container').innerHTML = CATEGORY_STANDARDS.map(item => {
@@ -107,27 +110,27 @@
       return `
         <div class="rounded-2xl border-2 transition flex flex-col justify-between p-5 ${
           isAvailable
-            ? 'bg-white border-wrsteal-600 shadow-md hover:shadow-xl hover:-translate-y-0.5'
-            : 'bg-white/85 border-wrsteal-100 hover:border-wrsteal-400/50'
+            ? 'bg-white border-wrsgreen-500 shadow-md hover:shadow-xl hover:-translate-y-0.5'
+            : 'bg-white border-wrsteal-100 hover:border-wrsgreen-500/50'
         }">
           <div>
             <div class="flex items-center justify-between gap-2 mb-3">
               <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold ${
                 isAvailable
-                  ? 'bg-wrsblack-900 text-white'
-                  : 'bg-wrsteal-100 text-wrsteal-800'
+                  ? 'bg-wrsblack-900 text-wrsgreen-400'
+                  : 'bg-wrsgreen-100 text-wrsgreen-800'
               }">${item.code}</span>
               <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${
                 isAvailable
                   ? 'bg-wrsorange-100 text-wrsorange-600'
-                  : 'bg-slate-100 text-slate-500'
+                  : 'bg-wrsteal-50 text-wrsteal-700 border border-wrsteal-100'
               }">${isAvailable ? 'Active Module' : 'Coming Soon'}</span>
             </div>
             <div class="flex items-start gap-3 mb-2.5">
               <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 text-base ${
                 isAvailable
-                  ? 'bg-wrsteal-600 text-white shadow-xs'
-                  : 'bg-wrsteal-50 text-wrsteal-600 border border-wrsteal-100'
+                  ? 'bg-wrsgreen-500 text-wrsblack-900 shadow-xs'
+                  : 'bg-wrsteal-100 text-wrsteal-700'
               }">
                 <i class="fa-solid ${item.icon}"></i>
               </div>
@@ -135,13 +138,13 @@
             </div>
             <p class="text-xs text-slate-600 leading-relaxed mb-4">${item.description}</p>
           </div>
-          <div class="pt-3 border-t border-wrsteal-100 flex items-center justify-between gap-2">
-            <span class="text-[11px] font-semibold text-wrsteal-700">
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-semibold text-wrsgreen-700">
               <i class="fa-regular fa-clock mr-1"></i>${item.duration}
             </span>
             ${isAvailable
-              ? `<a href="${item.href}" class="px-4 py-2 rounded-xl bg-wrsteal-600 hover:bg-wrsteal-700 text-white text-xs font-extrabold flex items-center gap-1.5 transition shadow-xs"><span>Start Module</span><i class="fa-solid fa-arrow-right"></i></a>`
-              : `<span class="px-3.5 py-2 rounded-xl bg-wrsteal-50 text-wrsteal-700/70 text-xs font-bold cursor-not-allowed">In Development</span>`
+              ? `<a href="${item.href}" class="px-4 py-2 rounded-xl bg-wrsgreen-600 hover:bg-wrsgreen-700 text-white text-xs font-extrabold flex items-center gap-1.5 transition shadow-xs"><span>Start Module</span><i class="fa-solid fa-arrow-right"></i></a>`
+              : `<span class="px-3.5 py-2 rounded-xl bg-wrsteal-50 text-wrsteal-700 text-xs font-bold cursor-not-allowed">In Development</span>`
             }
           </div>
         </div>
