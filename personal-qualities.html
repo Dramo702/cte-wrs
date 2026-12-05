@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Qualities and Abilities | Mojave CTE</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            mojaveblack: { 800: '#171717', 900: '#0A0A0A' },
+            mojavegreen: { 50: '#F0FDF4', 100: '#DCFCE7', 600: '#16A34A', 700: '#15803D', 800: '#14532D' },
+            mojaveorange: { 50: '#FFF7ED', 100: '#FFEDD5', 400: '#FB923C', 500: '#F97316', 600: '#EA580C', 700: '#C2410C' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-neutral-100 text-neutral-900 font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="bg-mojaveblack-900 text-white border-b-4 border-mojaveorange-500 shadow-lg sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 hover:opacity-90 transition">
+        <div class="w-10 h-10 rounded-xl bg-black border border-neutral-700 flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-user-check text-mojaveorange-400 text-lg"></i>
+        </div>
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-mojaveorange-400">Category 1 • Standards 1–5</span>
+          <h1 class="text-base sm:text-lg font-extrabold tracking-tight leading-tight">Personal Qualities and Abilities</h1>
+        </div>
+      </a>
+      <a href="index.html"
+        class="px-3.5 py-2 rounded-xl bg-mojaveblack-800 hover:bg-neutral-800 border border-neutral-700 text-xs font-bold text-neutral-200 hover:text-white flex items-center gap-2 transition">
+        <i class="fa-solid fa-arrow-left text-mojaveorange-400"></i>
+        <span>Back to Categories</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
+    <div class="mb-6">
+      <h2 class="text-2xl font-extrabold text-mojaveblack-900">Personal Qualities and Abilities Standards</h2>
+      <p class="text-xs sm:text-sm text-neutral-600 mt-1">Select an available standard below to launch its interactive module.</p>
+    </div>
+
+    <div id="cards-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-mojaveblack-900 text-neutral-400 border-t border-neutral-800 py-5 px-4 sm:px-6 text-xs">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div><span class="text-white font-bold">Mojave High School CTE</span> &bull; Workplace Readiness Skills Curriculum</div>
+      <div class="text-neutral-500">Created by OD</div>
+    </div>
+  </footer>
+
+  <script>
+    const CATEGORY_STANDARDS = [
+      { code: "CTE WRS S.1", title: "Creativity and Innovation", description: "Employs originality, inventiveness, and resourcefulness in the workplace.", duration: "~15 Mins", icon: "fa-lightbulb", status: "available", href: "cte-wrs-s1-module.html" },
+      { code: "CTE WRS S.2", title: "Critical Thinking and Problem-Solving", description: "Uses sound reasoning to analyze problems, evaluate potential solutions, and implement effective courses of action.", duration: "~15 Mins", icon: "fa-puzzle-piece", status: "coming-soon", href: "#" },
+      { code: "CTE WRS S.3", title: "Initiative and Self-Direction", description: "Independently looks for ways to improve the workplace and accomplish tasks.", duration: "~15 Mins", icon: "fa-compass", status: "coming-soon", href: "#" },
+      { code: "CTE WRS S.4", title: "Integrity", description: "Complies with laws, procedures, and workplace policies; demonstrates honesty, fairness, and respect.", duration: "~15 Mins", icon: "fa-scale-balanced", status: "coming-soon", href: "#" },
+      { code: "CTE WRS S.5", title: "Work Ethic", description: "Consistently works to the best of one's ability and is diligent, dependable, and accountable for one's actions.", duration: "~15 Mins", icon: "fa-briefcase", status: "coming-soon", href: "#" }
+    ];
+
+    document.getElementById('cards-container').innerHTML = CATEGORY_STANDARDS.map(item => {
+      const isAvailable = item.status === 'available';
+      return `
+        <div class="rounded-2xl border-2 transition flex flex-col justify-between p-5 ${isAvailable ? 'bg-white border-mojavegreen-700 shadow-md hover:shadow-xl hover:-translate-y-0.5' : 'bg-neutral-50 border-neutral-200 opacity-80'}">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold ${isAvailable ? 'bg-mojaveblack-900 text-mojaveorange-400' : 'bg-neutral-200 text-neutral-600'}">${item.code}</span>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${isAvailable ? 'bg-mojavegreen-100 text-mojavegreen-800' : 'bg-neutral-200 text-neutral-600'}">${isAvailable ? 'Active Module' : 'Coming Soon'}</span>
+            </div>
+            <div class="flex items-start gap-3 mb-2.5">
+              <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 text-base ${isAvailable ? 'bg-mojaveorange-100 text-mojaveorange-600' : 'bg-neutral-200 text-neutral-500'}">
+                <i class="fa-solid ${item.icon}"></i>
+              </div>
+              <h4 class="text-base font-extrabold text-mojaveblack-900 leading-snug">${item.title}</h4>
+            </div>
+            <p class="text-xs text-neutral-600 leading-relaxed mb-4">${item.description}</p>
+          </div>
+          <div class="pt-3 border-t border-neutral-200 flex items-center justify-between gap-2">
+            <span class="text-[11px] font-semibold text-neutral-500"><i class="fa-regular fa-clock mr-1"></i>${item.duration}</span>
+            ${isAvailable
+              ? `<a href="${item.href}" class="px-4 py-2 rounded-xl bg-mojavegreen-700 hover:bg-mojavegreen-800 text-white text-xs font-extrabold flex items-center gap-1.5 transition"><span>Start Module</span><i class="fa-solid fa-arrow-right"></i></a>`
+              : `<span class="px-3.5 py-2 rounded-xl bg-neutral-200 text-neutral-500 text-xs font-bold cursor-not-allowed">In Development</span>`
+            }
+          </div>
+        </div>
+      `;
+    }).join('');
+  </script>
+</body>
+</html>
