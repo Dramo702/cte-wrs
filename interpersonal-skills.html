@@ -98,11 +98,11 @@
 
   <script>
     const CATEGORY_STANDARDS = [
-      { code: "CTE WRS S.6", title: "Conflict Resolution", description: "Negotiates diplomatic solutions to interpersonal and workplace issues.", duration: "~15 Mins", icon: "fa-handshake", status: "coming-soon", href: "#" },
-      { code: "CTE WRS S.7", title: "Listening and Speaking", description: "Listens attentively and asks questions to clarify meaning; articulates ideas clearly in a manner appropriate for the setting and audience.", duration: "~15 Mins", icon: "fa-ear-listen", status: "coming-soon", href: "#" },
-      { code: "CTE WRS S.8", title: "Respect for Diversity", description: "Values individual differences and works collaboratively with people of diverse backgrounds, viewpoints, and experiences.", duration: "~15 Mins", icon: "fa-earth-americas", status: "coming-soon", href: "#" },
-      { code: "CTE WRS S.9", title: "Customer Service Orientation", description: "Anticipates and addresses the needs of customers and coworkers, providing thoughtful, courteous, and knowledgeable service.", duration: "~15 Mins", icon: "fa-headset", status: "coming-soon", href: "#" },
-      { code: "CTE WRS S.10", title: "Teamwork", description: "Shares responsibility for collaborative work and respects the thoughts, opinions, and contributions of other team members.", duration: "~15 Mins", icon: "fa-users", status: "coming-soon", href: "#" }
+      { code: "CTE WRS S.6", title: "Conflict Resolution", description: "Negotiates diplomatic solutions to interpersonal and workplace issues.", duration: "~15 Mins", icon: "fa-handshake", status: "available", href: "cte-wrs-s6-module.html" },
+      { code: "CTE WRS S.7", title: "Listening and Speaking", description: "Listens attentively and asks questions to clarify meaning; articulates ideas clearly in a manner appropriate for the setting and audience.", duration: "~15 Mins", icon: "fa-ear-listen", status: "available", href: "cte-wrs-s7-module.html" },
+      { code: "CTE WRS S.8", title: "Respect for Diversity", description: "Values individual differences and works collaboratively with people of diverse backgrounds, viewpoints, and experiences.", duration: "~15 Mins", icon: "fa-earth-americas", status: "available", href: "cte-wrs-s8-module.html" },
+      { code: "CTE WRS S.9", title: "Customer Service Orientation", description: "Anticipates and addresses the needs of customers and coworkers, providing thoughtful, courteous, and knowledgeable service.", duration: "~15 Mins", icon: "fa-headset", status: "available", href: "cte-wrs-s9-module.html" },
+      { code: "CTE WRS S.10", title: "Teamwork", description: "Shares responsibility for collaborative work and respects the thoughts, opinions, and contributions of other team members.", duration: "~15 Mins", icon: "fa-users", status: "available", href: "cte-wrs-s10-module.html" }
     ];
 
     document.getElementById('cards-container').innerHTML = CATEGORY_STANDARDS.map(item => {
@@ -124,7 +124,7 @@
                 isAvailable
                   ? 'bg-wrsorange-100 text-wrsorange-600'
                   : 'bg-wrsteal-50 text-wrsteal-700 border border-wrsteal-100'
-              }">${isAvailable ? 'Active Module' : 'Coming Soon'}</span>
+              }">${isAvailable ? 'Active' : 'Coming Soon'}</span>
             </div>
             <div class="flex items-start gap-3 mb-2.5">
               <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 text-base ${
